@@ -8,25 +8,25 @@ cask "sandy" do
     end
   end
 
-  version "0.14.1"
+  version "0.14.2"
 
   on_macos do
     on_arm do
-      sha256 "5bb865db6de5a3fc5c6475f3970e471fbf062b498c3ed668ba17d08782fc7719"
+      sha256 "dba8c14a2b5b43af9d781b243e3e7a727f9526cc677e4149b1accbe930eb3993"
       url "https://github.com/jamestelfer/sandy/releases/download/v#{version}/sandy-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d4932d6c494d76fb03513b073e25885ad9db9d3609ddd98dca75165865382572"
+      sha256 "e17aa6c8bb3d08cac89378f708fe767e7aff48bb3cf7589f6e28a0daa3dfe5be"
       url "https://github.com/jamestelfer/sandy/releases/download/v#{version}/sandy-#{version}-darwin-x64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4e6a18876ef34e4dc26611538dc8d0a27a8835e5163828473e037edf8ccb7d19"
+      sha256 "d97bc32922f69b44230daef1127ec88442fe4e7a9584e794879e0137d6cbc196"
       url "https://github.com/jamestelfer/sandy/releases/download/v#{version}/sandy-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "22f86e7b1711aa74a192a3e3f437f7a1df8f41c591a745148072738ade0cd896"
+      sha256 "ccf265f633399cb47301f5a9f1dd4fcaeb68677b2a2bf63f611c2fbe1783253b"
       url "https://github.com/jamestelfer/sandy/releases/download/v#{version}/sandy-#{version}-linux-x64.tar.gz"
     end
   end
