@@ -6,25 +6,25 @@ cask "crush-acp-bridge" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "2f5476e41db020874e6c3b904be26c4d0af575562438ae89f1c416881f30ab87"
+      sha256 "e061e05e1371139777236091e1e2bc10a2439f4d09ee762f7bab5d5230cbf36f"
       url "https://github.com/jamestelfer/crush-acp-bridge/releases/download/v#{version}/crush-acp-bridge_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "06963039e01f130dbec795b3c88b19cec9e800b594676ca50f16241699632b8c"
+      sha256 "41e0ebb7e35ebc649fe62a7684f589a99b724c7653c1aaa8a6c30b4c95a73f5d"
       url "https://github.com/jamestelfer/crush-acp-bridge/releases/download/v#{version}/crush-acp-bridge_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c864d2107aa63a4bb8e117773cb09148164fd50b948deff3169adfbe4d91312c"
+      sha256 "0e69da5a42ebbd926991fbdcdf55842b1a72904857daffc01fa59bdc9682c9d2"
       url "https://github.com/jamestelfer/crush-acp-bridge/releases/download/v#{version}/crush-acp-bridge_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e07ff4b152d66b8543e32c7b0d397e5be5a3c0ee9aee295413498e2ff7d46798"
+      sha256 "8a79c0f6c582263b1e4294f73295039f4796cde66a1420e1aed0d792bdc0f30e"
       url "https://github.com/jamestelfer/crush-acp-bridge/releases/download/v#{version}/crush-acp-bridge_linux_amd64.tar.gz"
     end
   end
