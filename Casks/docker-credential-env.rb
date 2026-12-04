@@ -6,25 +6,25 @@ cask "docker-credential-env" do
     end
   end
 
-  version "1.0.5"
+  version "1.0.6"
 
   on_macos do
     on_arm do
-      sha256 "8fd572c3de14b0c8446a7245b931ece90617b04c75f937089aa86e9ae36e5d47"
+      sha256 "a67461b982fe7573fe457f07ae543a6bd9987b05a5718e63cc8cb98e9477c5a8"
       url "https://github.com/jamestelfer/docker-credential-env/releases/download/v#{version}/docker-credential-env_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f433e7d67af5b7da2a2c7a7d7eae335f3e16acdbc4b238b5d0d496d7b643d235"
+      sha256 "0d409c7fe5d080407bba62cb5e274213c79ebde4021fa0e9438d93073ceb45ae"
       url "https://github.com/jamestelfer/docker-credential-env/releases/download/v#{version}/docker-credential-env_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "af3fcb46ba17dd8b33968ce811a078547e57c2be5cae90fe4b2e49b2565a77c8"
+      sha256 "cb23f05282fcb8dc41ea05812ccf551836470cfd1ff21f626f8331b804c87140"
       url "https://github.com/jamestelfer/docker-credential-env/releases/download/v#{version}/docker-credential-env_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "41f85488f5890781322e6a8d5cffeaad56d2f1ef728187a6abb6a243ac53a93d"
+      sha256 "7838d36cedc0159d69a44632b598599fa992ade323f425187ff0409c88ce84bf"
       url "https://github.com/jamestelfer/docker-credential-env/releases/download/v#{version}/docker-credential-env_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "docker-credential-env" do
 
   binary "docker-credential-env"
 
-  # No zap stanza required
+  zap :not_required
 end
