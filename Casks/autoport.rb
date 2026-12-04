@@ -6,25 +6,25 @@ cask "autoport" do
     end
   end
 
-  version "1.0.0"
+  version "1.0.1"
 
   on_macos do
     on_arm do
-      sha256 "dbefeea69557fdfc3b46e88d11897c6f322596770081db969ec237af49f75e02"
+      sha256 "2d6aee62e3d9b3a96e65b9396e6cb89ab11518c9e028fc7e3d6766c6bd04f32c"
       url "https://github.com/jamestelfer/autoport/releases/download/v#{version}/autoport_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f81f2da4c14f6930e5b200d1f5421e6173dc4482dc9ef52894c5c17646364779"
+      sha256 "f9e1a8bf0cd579d5c6b255afbe27b66197ed7cb2cdcac33e81175e393e9acd2b"
       url "https://github.com/jamestelfer/autoport/releases/download/v#{version}/autoport_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1ff6de7deb100667739f30f71de8bc73518de5de22be00c76c13c32130aa8eef"
+      sha256 "15c150647bd903c64e8980758f742386f4ce81b724e31c5ce700470511fe829b"
       url "https://github.com/jamestelfer/autoport/releases/download/v#{version}/autoport_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e84ca5703889b3b96420d98531ed85ab27eae65f9b59a3b745f68f40b47eb900"
+      sha256 "636beb18d514e7ee1c85a36bf29ade867194d24d0c1f53fb4aceb9064ae8a9c1"
       url "https://github.com/jamestelfer/autoport/releases/download/v#{version}/autoport_linux_amd64.tar.gz"
     end
   end
