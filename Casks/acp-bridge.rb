@@ -6,25 +6,25 @@ cask "acp-bridge" do
     end
   end
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "79277ef2e8dcbfc3cedfcf64d15b766059816ecdeab203ef895efea0a9a1ad8b"
+      sha256 "218dab4783c7f991f4057447e67f22075b223cf6dc0a73008404fa469a88f61c"
       url "https://github.com/jamestelfer/acp-bridge/releases/download/v#{version}/acp-bridge_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8d959ed15817d7604ef9aabc015b332b145205e53f10f9bb5f4be017e22b69e7"
+      sha256 "7900f43792f029890935e080731f2ec1e5969a374443718318f041923e3d87e3"
       url "https://github.com/jamestelfer/acp-bridge/releases/download/v#{version}/acp-bridge_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "69b177b8df03618faf5d920fdf3a209fac12b8643c5720bd5e61e4a25687c759"
+      sha256 "cbac56456b7a3f73f86d5db8d3b49342d071c52d693460cd52cd7410d6acff9b"
       url "https://github.com/jamestelfer/acp-bridge/releases/download/v#{version}/acp-bridge_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "474b3c06048c5b232ecac145569316f96b368e401193f8ff14cdd40e8d9d51e7"
+      sha256 "b57c7f1c2e628466e998233b99adf0d635bd53e8a380363e00b233330218186e"
       url "https://github.com/jamestelfer/acp-bridge/releases/download/v#{version}/acp-bridge_linux_amd64.tar.gz"
     end
   end
