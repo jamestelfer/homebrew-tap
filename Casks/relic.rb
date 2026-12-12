@@ -6,25 +6,25 @@ cask "relic" do
     end
   end
 
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
-      sha256 "c8152b506c2347344a64d7cd5cca08f7ba4ea8a9340000c7f7553df20c8f0a70"
+      sha256 "94044847d99f9ee02771960f1ef80435dfbb171452884a518cebf9191b14d918"
       url "https://github.com/jamestelfer/relic/releases/download/v#{version}/relic_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "945aa97c5ace9cda8afe6a07b5e5843fbb7ed0c8a85e2143658d190922373bb8"
+      sha256 "23a0a29a85a4b0c47f0756aa623ca309a039bfb73f76854f35143c195cf31898"
       url "https://github.com/jamestelfer/relic/releases/download/v#{version}/relic_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "718aeeb8ca3dff162290efc0f39c594ef656b0dcbc644f2c4a1457c046a62eb2"
+      sha256 "5abbee04fcd26263adbea7f1b54bebfa5c7ab6be80f6724c6180638abedf62dc"
       url "https://github.com/jamestelfer/relic/releases/download/v#{version}/relic_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "657fd82e49ca66e537b7f67968580799430532d66b280f18c9c4172b82c5c85a"
+      sha256 "a07f337c26f6434df819ac963bba189df9601f7f3c2320ee688b123bba6b2c97"
       url "https://github.com/jamestelfer/relic/releases/download/v#{version}/relic_linux_amd64.tar.gz"
     end
   end
