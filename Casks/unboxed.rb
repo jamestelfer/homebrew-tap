@@ -6,25 +6,25 @@ cask "unboxed" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "006186647fecc8d2e2243114ea8a170ac2a82f2a34174680a17fa00d70a0cf42"
+      sha256 "e0fb5b21d62861cbb3db5a5c5108aadcc6770de445bbe7aadbb3c2e623d165a7"
       url "https://github.com/jamestelfer/unboxed/releases/download/v#{version}/unboxed_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "69f0578041ebd4471017432a3f8904228a1a3e03b961c9c1fa4e47ba3e1a5328"
+      sha256 "d918d2d61e2d4985bade7c1079fb819521a795971942c988ab414efa69f42644"
       url "https://github.com/jamestelfer/unboxed/releases/download/v#{version}/unboxed_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "00d267cb806fa2dc2dcf967b511f92411618aa10fbe7ccd0423071b3ad62bb2c"
+      sha256 "97cfbe7356592739ac6f89017dfa54ec46903710d029d40a9b4ea25b3d98947e"
       url "https://github.com/jamestelfer/unboxed/releases/download/v#{version}/unboxed_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "124826ffe095eb35f780211809f822eb08ca76544f47e6d52669970d0b68f260"
+      sha256 "fd79627c2d73a2e31b78b77936087c332192b86fce72fd6f5b924ff34746aa3f"
       url "https://github.com/jamestelfer/unboxed/releases/download/v#{version}/unboxed_linux_amd64.tar.gz"
     end
   end
