@@ -6,25 +6,25 @@ cask "imds-broker" do
     end
   end
 
-  version "0.6.1"
+  version "0.6.2"
 
   on_macos do
     on_arm do
-      sha256 "c80384f3a112cb3d6efc747c86f0d451df2a1bace3b32fccf92dace0a395d9f7"
+      sha256 "20705595487f1fa088efba92a75067b72a2a684b35c94bc14ba733e4a6154261"
       url "https://github.com/jamestelfer/imds-broker/releases/download/v#{version}/imds-broker_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "333b2ab20adacf0c698a9b2b00850c9eba915728a36caf551d9f0e7bbaef30a1"
+      sha256 "d9306cc13047a1d5d920ec1a9ff7d9b1c090e48ad89c8040cf37fb1d75624f41"
       url "https://github.com/jamestelfer/imds-broker/releases/download/v#{version}/imds-broker_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e7fb15b5e8c309d9a2e2ba54e61a60c6258c93eabb64a73d1e6bf2b1582e3bd5"
+      sha256 "e8db21eb26b3d9148fca70e922c6122a0a5d50aa204a25903c6a28cef1d7403d"
       url "https://github.com/jamestelfer/imds-broker/releases/download/v#{version}/imds-broker_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "db118c0a0686f41aacc1ef29116085baa074310a0dc3c012ca5daa9d81011baf"
+      sha256 "d242e2ead55ddb8949ce1da261c3b50a9f0a695daef9ebccc16b2b3b3721bd5d"
       url "https://github.com/jamestelfer/imds-broker/releases/download/v#{version}/imds-broker_linux_amd64.tar.gz"
     end
   end
