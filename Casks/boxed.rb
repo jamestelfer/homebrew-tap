@@ -6,25 +6,25 @@ cask "boxed" do
     end
   end
 
-  version "1.3.4"
+  version "1.3.5"
 
   on_macos do
     on_arm do
-      sha256 "375778f5b25faebae96b65e4fb9f051396c64a3f70619efcdf5fd3181dcb5acd"
+      sha256 "109bcf5e7b4c81accac4f9b7d012a7825154c1ec7dc0254d1ce14dcd30a84b73"
       url "https://github.com/jamestelfer/boxed/releases/download/v#{version}/boxed_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1910884edc27f48601943dcef08c98542ff7b72997be3ef6402cac1d16fe5ff1"
+      sha256 "9615af03e95979a83ae4358703a2f9109777b145535a7ad5ad2aa7b73c0063ee"
       url "https://github.com/jamestelfer/boxed/releases/download/v#{version}/boxed_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a45af462991c8deb8447a688ed95ebe14ac223ccc5c5ddc6a20aec55b298bf1e"
+      sha256 "92c7bcccd4609af5f236a5d5c8827ca80e82bb87a72ea5df34596994cf21985c"
       url "https://github.com/jamestelfer/boxed/releases/download/v#{version}/boxed_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "dc8ccdf7a862971b508c1bdf107012d83eec228265e7879c122ce55c7533d796"
+      sha256 "a0b5d24d67c0a69a39f7e6a19922840a8495677955692428df633b7209b64105"
       url "https://github.com/jamestelfer/boxed/releases/download/v#{version}/boxed_linux_amd64.tar.gz"
     end
   end
