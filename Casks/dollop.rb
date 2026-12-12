@@ -6,25 +6,25 @@ cask "dollop" do
     end
   end
 
-  version "1.22.2"
+  version "1.22.3"
 
   on_macos do
     on_arm do
-      sha256 "e943bf0603936f1833f1b5cee63e9bddb2ba6f01f5602e600b369f7f0cfe7794"
+      sha256 "e86e668e143620250031b05e218882946e6b3c9007a713a9204ba59574f916b2"
       url "https://github.com/jamestelfer/dollop/releases/download/v#{version}/dollop_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "575d342c2fcd96b01306591945e49d7c1e4b7e6267c0b8248550de6f0a408853"
+      sha256 "f6235850ed4dab16edc430cc32587cb946c135302033da0ff9f4ab6e4fe86074"
       url "https://github.com/jamestelfer/dollop/releases/download/v#{version}/dollop_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a7abad039f2309f71e62d42f647af192cba870d43d5ee66927013538333b9a8e"
+      sha256 "a342028518b40054964c4174f636ea3365f95c9298dabebdc6f9ac255835ec0f"
       url "https://github.com/jamestelfer/dollop/releases/download/v#{version}/dollop_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c0d9073a6fe6a0208b691021e3dd7dcbf0fc2de847ec5d43e9dc474bd9e800cc"
+      sha256 "eaf90dfc3a376b1bcaf6653530c89b4472cb6b0d803842898dee1f7a7910e087"
       url "https://github.com/jamestelfer/dollop/releases/download/v#{version}/dollop_linux_amd64.tar.gz"
     end
   end
